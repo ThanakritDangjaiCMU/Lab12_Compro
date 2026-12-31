@@ -1,8 +1,7 @@
 #include<iostream>
-#include<ctime>
 using namespace std;
 
-long long fibonacci(int num);
+long long fibonacci(long long num);
 
 int main(){
     clock_t start = clock();
@@ -13,11 +12,6 @@ int main(){
     return 0;
 }
 
-long long fibonacci(int num) {
-    if (num == 1 || num == 0) {
-        return num;
-    }
-    else {
-        return fibonacci(num-1) + fibonacci(num-2);
-    }
+long long fibonacci(long long num) {
+    return (num <= 1) ? num : fibonacci(num - 1) + fibonacci(num - 2);
 }
